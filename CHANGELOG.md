@@ -27,6 +27,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Bump `actions/checkout` from 6 to 7 ([#87](https://github.com/ebsnet/CSRGenerator/pull/87))
 - Bump `actions/setup-java` from 5 to 6 ([#100](https://github.com/ebsnet/CSRGenerator/pull/100))
 - Bump `com.github.bjornvester.wsdl2java` from 2.0.2 to 2.0.4 ([#108](https://github.com/ebsnet/CSRGenerator/pull/108))
+- Bump `org.ajoberstar.grgit` from 5.3.3 to 5.3.4 ([#119](https://github.com/ebsnet/CSRGenerator/pull/119))
 
 ## [1.4.1] 2026-01-19
 
