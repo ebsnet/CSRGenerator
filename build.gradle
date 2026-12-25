@@ -19,7 +19,7 @@ plugins {
   // some lints for dependencies
   id 'nebula.lint' version '21.4.3'
   // resolve git branch name
-  id 'org.ajoberstar.grgit' version '5.3.3'
+  id 'org.ajoberstar.grgit' version '5.3.4'
 
   id "com.github.bjornvester.wsdl2java" version "2.0.4"
 }
